@@ -1,11 +1,11 @@
 
 ## Hi there, I'm Suntrakanesh 👋
-*Passionate in Electronics | Focusing on Embedded System | Embedded Programming*
+*Electrical Engineer in Team Screwtenizer | Vice Chair of IEEE GCT | Electronics Enthusiast*
 
 ### Here are some cool stuffs about myself :
 
 - 🔭 I’m currently pursuing Electronics and Instrumentation Engineering in [Government College of Technology,Coimbatore](http://www.gct.ac.in/)
-- 🌱 I’m currently learning Computer Architecture and Embedded Programming
+- 🌱 I’m currently learning VLSI and System Verilog
 - 👯 I’m looking to collaborate on next generation computing such as Quantum and Neuromorphic computing
 - 📫 How to reach me : [Linkedin](https://www.linkedin.com/in/suntrakanesh-su-0a81471a4/)
 - 😄 Pronouns: He/his
