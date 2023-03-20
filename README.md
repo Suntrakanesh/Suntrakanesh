@@ -1,6 +1,6 @@
 
 ## Hi there, I'm Suntrakanesh 👋
-*Electrical Engineer in Team Screwtenizer | Vice Chair of IEEE GCT | Electronics Enthusiast*
+*Chairperson of IEEE GCT | Electronics Enthusiast*
 
 ### Here are some cool stuffs about myself :
 
