@@ -52,18 +52,10 @@ I am an Electronics and Instrumentation Engineer with a strong passion for VLSI 
 - Link: [IOPscience](https://iopscience.iop.org/article/10.1088/1742-6596/1917/1/012003)
 - Description: This publication presents an automated system for efficient and accurate fuel level measurement at petrol stations. It improves communication and ensures timely refilling, addressing challenges faced in maintaining fuel stock.
 
-<div align="center">
-
-[![Programming](https://img.shields.io/badge/Programming-%20C%2C%20C%2B%2B%2C%20Python%2C%20System%20Verilog%2C%20ROSpy-brightgreen)](https://example.com)
-[![Software Tools](https://img.shields.io/badge/Software%20Tools-%20Tanner%20EDA%2C%20MATLAB%2C%20Altium%2C%20LTSpice%2C%20Proteus%2C%20LabView%2C%20Linux-blueviolet)](https://example.com)
-[![Technology](https://img.shields.io/badge/Technology-%20VLSI%2C%20CMOS%2C%20Git%2C%20IoT%2C%20Protocols%2C%20Arduino%2C%20Raspberry%20Pi%2C%20Data%20Acquisition%2C%20Sensors%2C%20Data%20Science%2C%20AI%2C%20ML%2C%20ROS%2C%20DSP%2C%20Control%20Systems%2C%20Jetson%20Nano-yellow)](https://example.com)
-
-</div>
-
 ## Skills 🚀
-- **Programming:** C, C++, Python, System Verilog, ROSpy
-- **Software Tools:** Tanner EDA, MATLAB, Altium, LTSpice, Proteus, LabView, Linux
-- **Technology:** VLSI, CMOS, Git, IoT, Protocols, Arduino, Raspberry Pi, Data Acquisition, Sensors, Data Science, AI, ML, ROS, DSP, Control Systems, Jetson Nano
+- **Programming:** 💻 C, C++, Python, System Verilog, ROSpy
+- **Software Tools:** 🛠️ Tanner EDA, MATLAB, Altium, LTSpice, Proteus, LabView, Linux
+- **Technology:** ⚙️ VLSI, CMOS, Git, IoT, Protocols, Arduino, Raspberry Pi, Data Acquisition, Sensors, Data Science, AI, ML, ROS, DSP, Control Systems, Jetson Nano
 
 ## GitHub Stats 📊
 [![Suntrakanesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Suntrakanesh&show_icons=true&theme=vue-dark)](https://github.com/anuraghazra/github-readme-stats)
