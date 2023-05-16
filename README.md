@@ -1,5 +1,7 @@
 # Hello, I'm Suntrakanesh Subramanian! 👋
-![Header](./https://github-production-user-asset-6210df.s3.amazonaws.com/64604283/238622841-064ec021-4bd4-45e3-8ba9-e117ae3c9fdc.png)
+
+![github-header-image](https://github.com/Suntrakanesh/Suntrakanesh/assets/64604283/064ec021-4bd4-45e3-8ba9-e117ae3c9fdc)
+
 ## About Me
 I am an Electronics and Instrumentation Engineer with a strong passion for VLSI design. I graduated from the Government College of Technology (GCT), Coimbatore, with a degree in Electronics and Instrumentation Engineering. I have experience in low power VLSI design and have worked on projects related to memory chip design, circuit optimization, and power reduction techniques.
 
