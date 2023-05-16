@@ -2,14 +2,14 @@
 
 ![github-header-image](https://github.com/Suntrakanesh/Suntrakanesh/assets/64604283/064ec021-4bd4-45e3-8ba9-e117ae3c9fdc)
 
-## About Me
+## About Me 💬
 - 🎓 Graduated from the Government College of Technology (GCT), Coimbatore, with a degree in Electronics and Instrumentation Engineering.
 - 💡 Passionate about VLSI design and dedicated to achieving excellence in the field
 - 💪 Experienced in low power VLSI design, specializing in memory chip design, circuit optimization, and power reduction techniques.
 - 💻 Proficient in coding with a strong focus on automation.
 - 🚀 Skilled in Python, C++, and Verilog for developing automation scripts and driving innovation in VLSI design.
 
-## Projects
+## Projects 📂
 
 <details>
 <summary>Hand Cricket using Python 🏏</summary>
