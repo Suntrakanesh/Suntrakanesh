@@ -82,3 +82,5 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suntrakanesh-subramanian-0a81471a4/)
 
 *Thank you for visiting my GitHub profile! I am passionate about VLSI design and committed to creating innovation!*
+
+[Footer](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
