@@ -47,9 +47,9 @@ I am an Electronics and Instrumentation Engineer with a strong passion for VLSI 
 <details>
 <summary>SAPON approach: A new technique for Low Power VLSI Design 📉</summary>
 <br>
-
-- Link: [IEEE Xplore](https://ieeexplore.ieee.org/document/9708489)
-- Description: This publication introduces the SAPON technique, a novel approach for reducing power consumption in VLSI circuits. It discusses the importance of low power design and compares the proposed technique with standard reduction techniques.
+  
+- *This publication introduces the SAPON technique, a novel approach for reducing power consumption in VLSI circuits. It discusses the importance of low power design and compares the proposed technique with standard reduction techniques.*
+- **Link:** [IEEE Xplore](https://ieeexplore.ieee.org/document/9708489)
 
 </details>
 
@@ -57,9 +57,9 @@ I am an Electronics and Instrumentation Engineer with a strong passion for VLSI 
 <summary>Compactible level Measurement and Forewarning in Petrol Station ⛽</summary>
 <br>
 
-- Link: [IOPscience](https://iopscience.iop.org/article/10.1088/1742-6596/1917/1/012003)
-- Description: This publication presents an automated system for efficient and accurate fuel level measurement at petrol stations. It improves communication and ensures timely refilling, addressing challenges faced in maintaining fuel stock.
-
+- *This publication presents an automated system for efficient and accurate fuel level measurement at petrol stations. It improves communication and ensures timely refilling, addressing challenges faced in maintaining fuel stock.*
+- **Link:** [IOPscience](https://iopscience.iop.org/article/10.1088/1742-6596/1917/1/012003)
+  
 </details>
 
 
