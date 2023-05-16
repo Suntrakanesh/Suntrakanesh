@@ -1,33 +1,46 @@
+# Hello, I'm Suntrakanesh Subramanian! 👋
 
-## Hi there, I'm Suntrakanesh 👋
-*Chairperson of IEEE GCT | Electronics Enthusiast*
+## About Me
+I am an Electronics and Instrumentation Engineer with a strong passion for VLSI design. I graduated from the Government College of Technology (GCT), Coimbatore, with a degree in Electronics and Instrumentation Engineering. I have experience in low power VLSI design and have worked on projects related to memory chip design, circuit optimization, and power reduction techniques.
 
-### Here are some cool stuffs about myself :
+## Projects
+### Hand Cricket using Python 🏏
+- GitHub: [Hand Cricket using Python](https://github.com/DhanushpathiPrakash/Hand-Cricket-Using-Python)
+- Description: This project is a desktop version of the popular Hand Cricket game we used to play during our childhood. It brings back nostalgic memories and provides an interactive gaming experience using Python.
 
-- 🔭 I’m currently pursuing Electronics and Instrumentation Engineering in [Government College of Technology,Coimbatore](http://www.gct.ac.in/)
-- 🌱 I’m currently learning VLSI and System Verilog
-- 📫 How to reach me : [Linkedin](https://www.linkedin.com/in/suntrakanesh-su-0a81471a4/)
-- 😄 Pronouns: He/his
+### Magical Math ✨
+- GitHub: [Magical Math](https://github.com/Suntrakanesh/Magical-Math)
+- Description: Magical Math is a program implemented in C that performs a mathematical trick. It showcases the use of simple mathematical techniques and includes C graphics functions for an enhanced user experience.
 
-<img align="right" alt="GIF" src="https://user-images.githubusercontent.com/64604283/101611830-d8467e00-39be-11eb-8ead-72ab015813a1.gif" width="450" height="320" /> 
+### Blinking Squares 🔲
+- GitHub: [Blinking Squares]([link-to-repository](https://github.com/Suntrakanesh/Blinking-squares/blob/master/blinking_squares.c))
+- Description: Blinking Squares is a user-friendly game developed in C. It tests the player's concentration and curiosity with blinking squares, increasing the difficulty level with each stage.
 
-### Project works:
+### LPC Robot (Lake Plant Cutting Robot) 🤖
+- Description: LPC Robot (Lake Plant Cutting Robot) is a small-sized robot designed to cut unwanted plants and clean floating waste on the surface of lakes. It operates on battery power and can be controlled remotely. Its purpose is to maintain the cleanliness and ecological balance of lakes.
 
-| Tools | Links |
-| ---- | ---- |
-| **Multisim circuits**  | <a href="https://www.multisim.com/contributors/350511-suntrakanesh/" target="_blank"><img align="center" alt="Suntrakanesh's Multisim works" width="150px" src="https://user-images.githubusercontent.com/64604283/94007134-985bfb80-fdbe-11ea-90e5-691fed11ab6b.jpg" />  |
-| **Tinkercad works**  | <a href="https://www.tinkercad.com/users/iKUNEW7bex0-suntrakanesh?category=circuits&sort=likes&view_mode=default" target="_blank"><img align="center" alt="Suntrakanesh's Tinkercad works" width="120px" src="https://user-images.githubusercontent.com/64604283/94007523-35b72f80-fdbf-11ea-9bf5-5c2ca32eff10.png" />  |
+## Publications 📚
+### SAPON approach: A new technique for Low Power VLSI Design 📉
+- Link: [IEEE Xplore](https://ieeexplore.ieee.org/document/9708489)
+- Description: This publication introduces the SAPON technique, a novel approach for reducing power consumption in VLSI circuits. It discusses the importance of low power design and compares the proposed technique with standard reduction techniques.
 
-### Skills:
+### Compactible level Measurement and Forewarning in Petrol Station ⛽
+- Link: [IOPscience](https://iopscience.iop.org/article/10.1088/1742-6596/1917/1/012003)
+- Description: This publication presents an automated system for efficient and accurate fuel level measurement at petrol stations. It improves communication and ensures timely refilling, addressing challenges faced in maintaining fuel stock.
 
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c) ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-232F7E?style=flat-square&logo=microsoft-azure) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=flat-square&logo=Raspberry-Pi) ![MATLAB](https://img.shields.io/badge/-MATALB-0076A8?style=flat-square&logo=Mathworks&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-black?style=flat-square&logo=arduino) ![ROS](https://img.shields.io/badge/ROS-darkblue?style=flat-square&logo=ros) ![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript) ![Nodejs](https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=Node.js) ![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python) ![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react) ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
+## Skills 🚀
+- Programming: C, C++, Python, System Verilog, ROSpy
+- Software Tools: Tanner EDA, MATLAB, Altium, LTSpice, Proteus, LabView, Linux
+- Technology: VLSI, CMOS, Git, IoT, Protocols, Arduino, Raspberry Pi, Data Acquisition, Sensors, Data Science, AI, ML, ROS, DSP, Control Systems, Jetson Nano
 
-[![Suntrakanesh's github stats](https://github-readme-stats.vercel.app/api?username=Suntrakanesh&show_icons=true&theme=vue-dark)](https://github.com/anuraghazra/github-readme-stats) 
-### Follow me on :
+## GitHub Stats 📊
+[![Suntrakanesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Suntrakanesh&show_icons=true&theme=vue-dark)](https://github.com/anuraghazra/github-readme-stats)
 
-<a href="https://www.linkedin.com/in/suntrakanesh-su-0a81471a4/" target="_blank">
-  <img align="left" alt="Suntrakanesh's Linkdein" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
-<a href="https://medium.com/@gsks.gs60" target="_blank">
-  <img align="left" alt="Suntrakanesh's Writings" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/medium.svg" />
-</a>
+## Blog ✍️
+Check out my blog on Medium: [Medium Blog](https://medium.com/@gsks.gs60)
+
+## Contact Me 📫
+Feel free to reach out to me through the following channels:
+- LinkedIn: [Suntrakanesh Subramanian](https://www.linkedin.com/in/suntrakanesh-subramanian-0a81471a4/)
+
+Thank you for visiting my GitHub profile! I am passionate about VLSI design and committed to creating
