@@ -12,6 +12,8 @@
 
 ## Projects 📂
 
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Gif" width="250" align="right">
+
 <details>
 <summary>Hand Cricket using Python 🏏</summary>
 
@@ -45,8 +47,6 @@
 - *LPC Robot (Lake Plant Cutting Robot) is a small-sized robot designed to cut unwanted plants and clean floating waste on the surface of lakes. It operates on battery power and can be controlled remotely. Its purpose is to maintain the cleanliness and ecological balance of lakes.*
 
 </details>
-
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Gif" width="200" align="right">
 
 ## Publications 📚
 
