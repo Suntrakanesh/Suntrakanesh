@@ -8,7 +8,7 @@ I am an Electronics and Instrumentation Engineer with a strong passion for VLSI 
 <details>
 <summary>Hand Cricket using Python 🏏</summary>
 
-- GitHub: [Hand Cricket using Python](https://github.com/DhanushpathiPrakash/Hand-Cricket-Using-Python)
+- Repo: [Hand Cricket using Python](https://github.com/DhanushpathiPrakash/Hand-Cricket-Using-Python)
 
 - This project is a desktop version of the popular Hand Cricket game we used to play during our childhood. It brings back nostalgic memories and provides an interactive gaming experience using Python.
 
@@ -17,25 +17,25 @@ I am an Electronics and Instrumentation Engineer with a strong passion for VLSI 
 <details>
 <summary>Magical Math ✨</summary>
 
-GitHub: [Magical Math](https://github.com/Suntrakanesh/Magical-Math)
+- Repo: [Magical Math](https://github.com/Suntrakanesh/Magical-Math)
 
-Magical Math is a program implemented in C that performs a mathematical trick. It showcases the use of simple mathematical techniques and includes C graphics functions for an enhanced user experience.
+- Magical Math is a program implemented in C that performs a mathematical trick. It showcases the use of simple mathematical techniques and includes C graphics functions for an enhanced user experience.
 
 </details>
 
 <details>
 <summary>Blinking Squares 🔲</summary>
 
-GitHub: [Blinking Squares](https://github.com/Suntrakanesh/Blinking-squares/blob/master/blinking_squares.c)
+- Repo: [Blinking Squares](https://github.com/Suntrakanesh/Blinking-squares/blob/master/blinking_squares.c)
 
-Blinking Squares is a user-friendly game developed in C. It tests the player's concentration and curiosity with blinking squares, increasing the difficulty level with each stage.
+- Blinking Squares is a user-friendly game developed in C. It tests the player's concentration and curiosity with blinking squares, increasing the difficulty level with each stage.
 
 </details>
 
 <details>
 <summary>LPC Robot (Lake Plant Cutting Robot) 🤖</summary>
 
-LPC Robot (Lake Plant Cutting Robot) is a small-sized robot designed to cut unwanted plants and clean floating waste on the surface of lakes. It operates on battery power and can be controlled remotely. Its purpose is to maintain the cleanliness and ecological balance of lakes.
+- LPC Robot (Lake Plant Cutting Robot) is a small-sized robot designed to cut unwanted plants and clean floating waste on the surface of lakes. It operates on battery power and can be controlled remotely. Its purpose is to maintain the cleanliness and ecological balance of lakes.
 
 </details>
 
