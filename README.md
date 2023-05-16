@@ -8,9 +8,9 @@ I am an Electronics and Instrumentation Engineer with a strong passion for VLSI 
 <details>
 <summary>Hand Cricket using Python 🏏</summary>
 
-GitHub: [Hand Cricket using Python](https://github.com/DhanushpathiPrakash/Hand-Cricket-Using-Python)
+- GitHub: [Hand Cricket using Python](https://github.com/DhanushpathiPrakash/Hand-Cricket-Using-Python)
 
-This project is a desktop version of the popular Hand Cricket game we used to play during our childhood. It brings back nostalgic memories and provides an interactive gaming experience using Python.
+- This project is a desktop version of the popular Hand Cricket game we used to play during our childhood. It brings back nostalgic memories and provides an interactive gaming experience using Python.
 
 </details>
 
