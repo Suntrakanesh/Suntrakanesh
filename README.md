@@ -44,15 +44,24 @@ I am an Electronics and Instrumentation Engineer with a strong passion for VLSI 
 
 ## Publications 📚
 
-### SAPON approach: A new technique for Low Power VLSI Design 📉
+<details>
+<summary>SAPON approach: A new technique for Low Power VLSI Design 📉</summary>
+<br>
 
-- Link: [IEEE Xplore](https://ieeexplore.ieee.org/document/9708489)
+- Link: <a href="https://ieeexplore.ieee.org/document/9708489"><img src="https://github.com/Suntrakanesh/Suntrakanesh/assets/64604283/5945a362-83a0-4641-bcee-57f51d407dac.png" alt="Link icon"></a>
 - Description: This publication introduces the SAPON technique, a novel approach for reducing power consumption in VLSI circuits. It discusses the importance of low power design and compares the proposed technique with standard reduction techniques.
 
-### Compactible level Measurement and Forewarning in Petrol Station ⛽
+</details>
 
-- Link: [IOPscience](https://iopscience.iop.org/article/10.1088/1742-6596/1917/1/012003)
+<details>
+<summary>Compactible level Measurement and Forewarning in Petrol Station ⛽</summary>
+<br>
+
+- Link: <a href="https://iopscience.iop.org/article/10.1088/1742-6596/1917/1/012003"><img src="https://github.com/Suntrakanesh/Suntrakanesh/assets/64604283/5945a362-83a0-4641-bcee-57f51d407dac.png" alt="Link icon"></a>
 - Description: This publication presents an automated system for efficient and accurate fuel level measurement at petrol stations. It improves communication and ensures timely refilling, addressing challenges faced in maintaining fuel stock.
+
+</details>
+
 
 ## Skills 🚀
 - **Programming:** 💻 C, C++, Python, System Verilog, ROSpy
