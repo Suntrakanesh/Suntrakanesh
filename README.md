@@ -42,21 +42,15 @@ I am an Electronics and Instrumentation Engineer with a strong passion for VLSI 
 
 ## Publications 📚
 
-<div align="center">
-  
-[![SAPON approach: A new technique for Low Power VLSI Design 📉](https://img.shields.io/badge/SAPON%20approach%3A%20A%20new%20technique%20for%20Low%20Power%20VLSI%20Design%20%F0%9F%93%89-IEEE%20Xplore-orange)](https://ieeexplore.ieee.org/document/9708489)
+### SAPON approach: A new technique for Low Power VLSI Design 📉
 
-</div>
+- Link: [IEEE Xplore](https://ieeexplore.ieee.org/document/9708489)
+- Description: This publication introduces the SAPON technique, a novel approach for reducing power consumption in VLSI circuits. It discusses the importance of low power design and compares the proposed technique with standard reduction techniques.
 
-This publication introduces the SAPON technique, a novel approach for reducing power consumption in VLSI circuits. It discusses the importance of low power design and compares the proposed technique with standard reduction techniques.
+### Compactible level Measurement and Forewarning in Petrol Station ⛽
 
-<div align="center">
-  
-[![Compactible level Measurement and Forewarning in Petrol Station ⛽](https://img.shields.io/badge/Compactible%20level%20Measurement%20and%20Forewarning%20in%20Petrol%20Station%20%F0%9F%9B%BD-IOPscience-blue)](https://iopscience.iop.org/article/10.1088/1742-6596/1917/1/012003)
-
-</div>
-
-This publication presents an automated system for efficient and accurate fuel level measurement at petrol stations. It improves communication and ensures timely refilling, addressing challenges faced in maintaining fuel stock.
+- Link: [IOPscience](https://iopscience.iop.org/article/10.1088/1742-6596/1917/1/012003)
+- Description: This publication presents an automated system for efficient and accurate fuel level measurement at petrol stations. It improves communication and ensures timely refilling, addressing challenges faced in maintaining fuel stock.
 
 
 ## Skills 🚀
