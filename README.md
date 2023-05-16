@@ -33,7 +33,7 @@ I am an Electronics and Instrumentation Engineer with a strong passion for VLSI 
 </details>
 
 <details>
-<summary>LPC Robot (Lake Plant Cutting Robot) 🤖</summary>
+<summary>LPC Robot (Lake Plant Cutting Robot) 🤖</summary><br>
 
 - LPC Robot (Lake Plant Cutting Robot) is a small-sized robot designed to cut unwanted plants and clean floating waste on the surface of lakes. It operates on battery power and can be controlled remotely. Its purpose is to maintain the cleanliness and ecological balance of lakes.
 
