@@ -42,26 +42,15 @@ I am an Electronics and Instrumentation Engineer with a strong passion for VLSI 
 
 ## Publications 📚
 
-<details>
-<summary>SAPON approach: A new technique for Low Power VLSI Design 📉</summary>
+### SAPON approach: A new technique for Low Power VLSI Design 📉
 
 - Link: [IEEE Xplore](https://ieeexplore.ieee.org/document/9708489)
 - Description: This publication introduces the SAPON technique, a novel approach for reducing power consumption in VLSI circuits. It discusses the importance of low power design and compares the proposed technique with standard reduction techniques.
 
-<iframe src="https://ieeexplore.ieee.org/document/9708489/embed" width="100%" height="500px"></iframe>
-
-</details>
-
-<details>
-<summary>Compactible level Measurement and Forewarning in Petrol Station ⛽</summary>
+### Compactible level Measurement and Forewarning in Petrol Station ⛽
 
 - Link: [IOPscience](https://iopscience.iop.org/article/10.1088/1742-6596/1917/1/012003)
 - Description: This publication presents an automated system for efficient and accurate fuel level measurement at petrol stations. It improves communication and ensures timely refilling, addressing challenges faced in maintaining fuel stock.
-
-<iframe src="https://iopscience.iop.org/article/10.1088/1742-6596/1917/1/012003/embed" width="100%" height="500px"></iframe>
-
-</details>
-
 
 ## Skills 🚀
 - Programming: C, C++, Python, System Verilog, ROSpy
