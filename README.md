@@ -83,4 +83,4 @@
 
 *Thank you for visiting my GitHub profile! I am passionate about VLSI design and committed to creating innovation!*
 
-[Footer](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
+![Footer](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
