@@ -61,10 +61,9 @@ I am an Electronics and Instrumentation Engineer with a strong passion for VLSI 
 [![Suntrakanesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Suntrakanesh&show_icons=true&theme=vue-dark)](https://github.com/anuraghazra/github-readme-stats)
 
 ## Blog ✍️
-Check out my blog on Medium: [Medium Blog](https://medium.com/@gsks.gs60)
+Check out my blog on Medium: [![Medium Blog](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@gsks.gs60)
 
 ## Contact Me 📫
-Feel free to reach out to me through the following channels:
-- LinkedIn: [Suntrakanesh Subramanian](https://www.linkedin.com/in/suntrakanesh-subramanian-0a81471a4/)
+Feel free to reach out to me through the following channels: [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suntrakanesh-subramanian-0a81471a4/)
 
 Thank you for visiting my GitHub profile! I am passionate about VLSI design and committed to creating
