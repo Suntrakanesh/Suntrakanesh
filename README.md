@@ -53,9 +53,9 @@ I am an Electronics and Instrumentation Engineer with a strong passion for VLSI 
 - Description: This publication presents an automated system for efficient and accurate fuel level measurement at petrol stations. It improves communication and ensures timely refilling, addressing challenges faced in maintaining fuel stock.
 
 ## Skills 🚀
-- Programming: C, C++, Python, System Verilog, ROSpy
-- Software Tools: Tanner EDA, MATLAB, Altium, LTSpice, Proteus, LabView, Linux
-- Technology: VLSI, CMOS, Git, IoT, Protocols, Arduino, Raspberry Pi, Data Acquisition, Sensors, Data Science, AI, ML, ROS, DSP, Control Systems, Jetson Nano
+- **Programming:** C, C++, Python, System Verilog, ROSpy
+- **Software Tools:** Tanner EDA, MATLAB, Altium, LTSpice, Proteus, LabView, Linux
+- **Technology:** VLSI, CMOS, Git, IoT, Protocols, Arduino, Raspberry Pi, Data Acquisition, Sensors, Data Science, AI, ML, ROS, DSP, Control Systems, Jetson Nano
 
 ## GitHub Stats 📊
 [![Suntrakanesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Suntrakanesh&show_icons=true&theme=vue-dark)](https://github.com/anuraghazra/github-readme-stats)
