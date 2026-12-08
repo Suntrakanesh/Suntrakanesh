@@ -1,89 +1,40 @@
-# Hello, I'm Suntrakanesh Subramanian! 👋
-
-![github-header-image](https://github.com/Suntrakanesh/Suntrakanesh/assets/64604283/064ec021-4bd4-45e3-8ba9-e117ae3c9fdc)
-
-## About Me 💬
-- 🎓 Graduated from the Government College of Technology (GCT), Coimbatore, with a degree in Electronics and Instrumentation Engineering.
-- 💡 Passionate about VLSI design and dedicated to achieving excellence in the field
-- 💪 Experienced in low power VLSI design, specializing in memory chip design, circuit optimization, and power reduction techniques.
-- 💻 Proficient in coding with a strong focus on automation.
-- 🚀 Skilled in Python, C++, and Verilog for developing automation scripts and driving innovation in VLSI design.
-
-
-## Projects 📂
-
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Gif" width="250" align="right">
-<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" alt="Gif" width="100" align="right">
-
-<details>
-<summary>Hand Cricket using Python 🏏</summary>
-
-- Repo: [Hand Cricket using Python](https://github.com/DhanushpathiPrakash/Hand-Cricket-Using-Python)
-
-- *This project is a desktop version of the popular Hand Cricket game we used to play during our childhood. It brings back nostalgic memories and provides an interactive gaming experience using Python.*
-
-</details>
-
-<details>
-<summary>Magical Math ✨</summary>
-
-- Repo: [Magical Math](https://github.com/Suntrakanesh/Magical-Math)
-
-- *Magical Math is a program implemented in C that performs a mathematical trick. It showcases the use of simple mathematical techniques and includes C graphics functions for an enhanced user experience.*
-
-</details>
-
-<details>
-<summary>Blinking Squares 🔲</summary>
-
-- Repo: [Blinking Squares](https://github.com/Suntrakanesh/Blinking-squares/blob/master/blinking_squares.c)
-
-- *Blinking Squares is a user-friendly game developed in C. It tests the player's concentration and curiosity with blinking squares, increasing the difficulty level with each stage.*
-
-</details>
-
-<details>
-<summary>LPC Robot (Lake Plant Cutting Robot) 🤖</summary><br>
-
-- *LPC Robot (Lake Plant Cutting Robot) is a small-sized robot designed to cut unwanted plants and clean floating waste on the surface of lakes. It operates on battery power and can be controlled remotely. Its purpose is to maintain the cleanliness and ecological balance of lakes.*
-
-</details>
-
-## Publications 📚
-
-<details>
-<summary>SAPON approach: A new technique for Low Power VLSI Design 📉</summary>
-<br>
-  
-- *This publication introduces the SAPON technique, a novel approach for reducing power consumption in VLSI circuits. It discusses the importance of low power design and compares the proposed technique with standard reduction techniques.*
-- **Link:** [IEEE Xplore](https://ieeexplore.ieee.org/document/9708489)
-
-</details>
-
-<details>
-<summary>Compactible level Measurement and Forewarning in Petrol Station ⛽</summary>
-<br>
-
-- *This publication presents an automated system for efficient and accurate fuel level measurement at petrol stations. It improves communication and ensures timely refilling, addressing challenges faced in maintaining fuel stock.*
-- **Link:** [IOPscience](https://iopscience.iop.org/article/10.1088/1742-6596/1917/1/012003)
-  
-</details>
-
-
-## Skills 🚀
-- **Programming:** 💻 C, C++, Python, System Verilog, ROSpy
-- **Software Tools:** 🛠️ Tanner EDA, MATLAB, Altium, LTSpice, Proteus, LabView, Linux
-- **Technology:** ⚙️ VLSI, CMOS, Git, IoT, Protocols, Arduino, Raspberry Pi, Data Acquisition, Sensors, Data Science, AI, ML, ROS, DSP, Control Systems, Jetson Nano
-
-## GitHub Stats 📊
-[![Suntrakanesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Suntrakanesh&show_icons=true&theme=vue-dark)](https://github.com/anuraghazra/github-readme-stats)
-
-## Blog ✍️
-[![Medium Blog](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@gsks.gs60)
-
-## Contact Me 📫
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suntrakanesh-subramanian-0a81471a4/)
-
-*Thank you for visiting my GitHub profile! I am passionate about VLSI design and committed to creating innovation!*
-
-![Footer](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
+Hi there, I'm Suntrakanesh Subramanian 👋
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
+![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)
+![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
+---
+👨‍💻 About Me
+I am a Scribe Design Engineer with 3+ years of experience in semiconductor test-structure design, custom analog/mixed-signal layout, and silicon validation at Micron Technology, currently pursuing my M.Tech in VLSI Design at IIT Roorkee.
+My passion lies deeply in Semiconductor Device Physics, Custom Layout Design, and Design-Technology Co-Optimization (DTCO). I specialize in architecting FEOL and BEOL test structures for next-generation memory technologies—including HBM, Wafer-on-Wafer (W2W), EUV lithography, and FinFET architectures—bridging the gap between process integration and electrical device characterization.
+🔭 Currently exploring: Nanoscale Devices, Compact Modeling of Semiconductor Devices, Compound Semiconductors, and TCAD Simulations.
+🏆 Recognized with: Micron Innovation Award (for modular Scribe Ring Oscillator design) & Micron Culture Champion Award.
+⚡ Beyond Silicon: When I'm not analyzing transistor characteristics or verifying physical layouts, you'll find me on the cricket pitch, playing table tennis, or pencil sketching.
+---
+🛠️ Domain Expertise & Technical Stack
+Device Physics & Silicon Characterization
+Core Focus: Device Physics, Design-Technology Co-Optimization (DTCO), Design of Experiments (DOE), Process Integration, Lithography & OPC, Silicon Validation.
+Test Structures: FinFET Mobility Structures, Ring Oscillators (RO), MOSCAP, Charge-Based Capacitance Measurement (CBCM), $BV_{dss}$ Breakdown & BEOL Parasitic Extraction Structures.
+Custom Layout & Physical Design
+Methodologies: Custom Analog & Mixed-Signal Layout, Scribe-Line Test Chip Architecture, Physical Verification (`DRC`, `LVS`, `ERC`).
+Process Nodes: Multi-node DRAM (160, 180, 190), 16Gb LPDDR5, W2W Graphics DRAM, PRAC, and NAND (170, 170S).
+EDA, Simulation & Scripting
+EDA & TCAD: `Cadence Virtuoso`, `Sentaurus TCAD (SProcess / SDevice)`, `SPICE`, `JMP`, `MATLAB`, `Linux`.
+Programming: `Cadence SKILL`, `Python`, `C`, `C++`.
+---
+🔬 Key Engineering & Design Highlights
+📐 Advanced Scribe Ring Oscillator (RO) Module Design: Architected a modular Scribe RO layout topology that increased measurement nodes by 125%, enabling high-resolution standby current characterization with zero additional PAD or DUT overhead. (Awarded Micron Innovation Award)
+🧪 180nm NMOS Process Simulation & Device Characterization (TCAD): Designed and simulated a 180nm NMOS transistor using Sentaurus TCAD (SProcess/SDevice). Optimized ion implantation doses, energies, and thermal annealing profiles to match target channel/LDD doping, extracting $V_{th}$, $I_{on}$, $I_{off}$, transconductance ($g_m$), output resistance ($r_o$), and impact ionization behavior.
+🛡️ $BV_{dss}$ Characterization Yield Recovery: Partnered with Device Characterization and Process Integration teams to resolve high-voltage $BV_{dss}$ inline measurement anomalies caused by wafer debris. Redesigned test-structure physical geometry and layout to mitigate residue accumulation and restore reliable parametric testing.
+🧬 Next-Gen Memory & FinFET Test Chip Enablement: Owned end-to-end design, layout, and physical verification of FinFET mobility, MOSCAP, and high-speed NAND qualification structures across parallel tape-outs ($800+\text{ DUTs/cycle}$), driving yield learning and PDK qualification.
+⚙️ Workflow & Simulation Enablement: Developed internal layout/simulation utilities (including SpiceMate and CBCM analysis pipelines) to streamline netlist debugging and accelerate parametric data extraction.
+---
+📄 Publications & Research
+Enhanced Simulation Support for Ring Oscillators (Micron Internal Seminar, Oct 2024)  
+Developed an enhanced simulation methodology quantifying phase noise contributions in scribe ring oscillators to improve module reliability and circuit design accuracy.
+SAPON Approach: A New Technique for Low Power VLSI Design (IEEE, Feb 2022)  
+Introduced a novel leakage-reduction circuit technique for CMOS logic gates (Inverter, NAND, NOR, MUX), outperforming conventional, LECTOR, LCNT, and STACK ONOFIC methods in sub-threshold/leakage power analysis.
+---
+🎓 Education
+M.Tech in VLSI Design — Indian Institute of Technology (IIT), Roorkee (2026 – Present)  
+Focus: MOS Device Physics, Nanoscale Devices, Compact Modeling, TCAD Lab, Device Characterization Lab.
+B.E. in Electronics and Instrumentation Engineering — Government College of Technology, Coimbatore (2019 – 2023)
